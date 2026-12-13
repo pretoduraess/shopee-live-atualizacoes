@@ -1,7 +1,7 @@
 {
-    "versao":  "3.14.2",
-    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.2.zip",
-    "sha256":  "5C653D8F6EBEA59452461FF84A6B4E79AC7F6AAFAD33D0283FDC9A56488505EF",
-    "notas":  "criar perfil: nunca usa o OBS antigo aberto; porta nova sorteada aleatória sem repetir; nome do perfil exato; portas protegidas entre navegadores",
-    "data":  "13/12/2026 20:29"
+    "versao":  "3.14.3",
+    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.3.zip",
+    "sha256":  "3A8DEB4CA3C525C9E19A24DE4AAA062287BF960CCA7BB73E771C424A2B5CD929",
+    "notas":  "aviso de atualização aparece no topo da tela principal (o que mudou em cada versão)",
+    "data":  "13/12/2026 20:31"
 }
