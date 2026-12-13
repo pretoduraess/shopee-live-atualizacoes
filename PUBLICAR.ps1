@@ -42,7 +42,7 @@ try {
     git remote add origin https://github.com/pretoduraess/shopee-live-atualizacoes.git
   }
   cmd /c "git add -A 2>&1" | Out-Null
-  git commit -m "Versão $versao $(if ($Notas) { '- ' + $Notas })" | Out-Null
+  git commit -m "Versão $versao $(if ($Notas) { '- ' + $Notas })" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" | Out-Null
   cmd /c "git push -u origin main 2>&1" | Out-Null
   if ($LASTEXITCODE -ne 0) { throw "git push falhou" }
 } finally { Pop-Location }
