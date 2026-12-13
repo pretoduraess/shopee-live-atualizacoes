@@ -34,15 +34,16 @@ $info = [ordered]@{
 }
 [IO.File]::WriteAllText($infoArq, ($info | ConvertTo-Json), (New-Object Text.UTF8Encoding $false))
 
+$ErrorActionPreference = "Continue"   # o git escreve mensagens normais no stderr
 Push-Location $aqui
 try {
   if (-not (Test-Path ".git")) {
-    git init -b main | Out-Null
+    cmd /c "git init -b main 2>&1" | Out-Null
     git remote add origin https://github.com/pretoduraess/shopee-live-atualizacoes.git
   }
-  git add -A
+  cmd /c "git add -A 2>&1" | Out-Null
   git commit -m "Versão $versao $(if ($Notas) { '- ' + $Notas })" | Out-Null
-  git push -u origin main 2>&1 | Out-Null
+  cmd /c "git push -u origin main 2>&1" | Out-Null
   if ($LASTEXITCODE -ne 0) { throw "git push falhou" }
 } finally { Pop-Location }
 "PUBLICADA a versão $versao ($nomeZip, sha256 $sha)"
