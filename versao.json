@@ -1,0 +1,7 @@
+{
+    "versao":  "3.14.1",
+    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.1.zip",
+    "sha256":  "2A585D4341EE45745BFA0F66546764CE4CDB2A8534BC5B647C4BD89B3E84A3B3",
+    "notas":  "prévia travada não fecha mais o OBS; cupom esgotado é pulado; reabre o OBS mais cedo quando não tem sinal; reabertura salva; atualização automática",
+    "data":  "12/12/2026 22:11"
+}
