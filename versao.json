@@ -1,7 +1,7 @@
 {
-    "versao":  "3.14.3",
-    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.3.zip",
-    "sha256":  "3A8DEB4CA3C525C9E19A24DE4AAA062287BF960CCA7BB73E771C424A2B5CD929",
-    "notas":  "aviso de atualização aparece no topo da tela principal (o que mudou em cada versão)",
-    "data":  "13/12/2026 20:31"
+    "versao":  "3.14.4",
+    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.4.zip",
+    "sha256":  "598FB3E254835B5E27C5D6D02658D0C50C12DD9837BA0C7CD5C8284062D15A25",
+    "notas":  "botão ⏻ PARAR TUDO: 1 clique abre a confirmação no meio da tela (Sim / Não); clique duplo não trava mais",
+    "data":  "13/12/2026 20:32"
 }
