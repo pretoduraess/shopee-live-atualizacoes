@@ -1,7 +1,7 @@
 {
-    "versao":  "3.14.11",
-    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.11.zip",
-    "sha256":  "1084BBBE65C46E9CF1B5FD128BC8BA5251E03B75AB98C54451D5381FFDB7D559",
-    "notas":  "🚀 prévia travada não segura mais: com o OBS enviando, entra ao vivo em ~15 s, sem refresh e sem religar nada",
+    "versao":  "3.14.12",
+    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.12.zip",
+    "sha256":  "A52741B4DD14570D2A149352690E5C694902A1E95F17D6325818C5D88A582582",
+    "notas":  "🚀 chave no OBS e OBS transmitindo = entra ao vivo direto, sem esperar a prévia da Shopee",
     "data":  "13/12/2026 23:28"
 }
