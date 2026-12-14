@@ -1,7 +1,7 @@
 {
-    "versao":  "3.14.8",
-    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.8.zip",
-    "sha256":  "B2A33B0AEAC5A449CB35E97399AF4E59CE02F46EC8CA4195F07C0128477ECA2D",
-    "notas":  "🚀 se alguém clicar \u0027Entrar ao vivo\u0027 na mão, a extensão percebe, para de mexer no OBS e segue com o resto (monitoramento); entra ao vivo mesmo com a prévia travada quando o OBS está enviando",
-    "data":  "13/12/2026 21:24"
+    "versao":  "3.14.9",
+    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.9.zip",
+    "sha256":  "2401EB3ED168C7367DD6E2ADCB2FD349759895BCE3C1B390C1B71D4FAC0407BC",
+    "notas":  "atualizações instalam sozinhas entre uma live e outra, mesmo com o monitoramento ligado; 🚀 percebe quando entram ao vivo na mão; entra ao vivo com a prévia travada se o OBS está enviando",
+    "data":  "13/12/2026 22:37"
 }
