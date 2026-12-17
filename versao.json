@@ -1,7 +1,7 @@
 {
-    "versao":  "3.14.12",
-    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.12.zip",
-    "sha256":  "A52741B4DD14570D2A149352690E5C694902A1E95F17D6325818C5D88A582582",
-    "notas":  "🚀 chave no OBS e OBS transmitindo = entra ao vivo direto, sem esperar a prévia da Shopee",
-    "data":  "13/12/2026 23:28"
+    "versao":  "3.14.13",
+    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.13.zip",
+    "sha256":  "C474A27D6E3B3E24D3CD84FF5179204936601F971F58F74651A2548B7A5DD11A",
+    "notas":  "💬 novo: comentários dos clientes no Telegram — ligue em Configurações \u003e Telegram \u003e Comentários dos clientes",
+    "data":  "17/12/2026 02:40"
 }
