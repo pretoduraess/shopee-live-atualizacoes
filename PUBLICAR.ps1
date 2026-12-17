@@ -15,7 +15,7 @@ if (Test-Path $infoArq) {
 # zip SEM o registro da ponte deste PC e sem arquivos de teste
 $tmp = (New-Item -ItemType Directory -Force (Join-Path $env:TEMP ("pub-" + [guid]::NewGuid().ToString("N")))).FullName
 Copy-Item (Join-Path $ext "*") $tmp -Recurse
-Remove-Item (Join-Path $tmp "ponte\ponte_obs.json"), (Join-Path $tmp "ponte\teste*") -Force -ErrorAction SilentlyContinue
+Remove-Item (Join-Path $tmp "ponte\ponte_obs.json"), (Join-Path $tmp "ponte\teste*"), (Join-Path $tmp "ponte\ponte_refeita*") -Force -ErrorAction SilentlyContinue
 $nomeZip = "shopee-live-$versao.zip"
 $zip = Join-Path $aqui $nomeZip
 Remove-Item $zip -Force -ErrorAction SilentlyContinue

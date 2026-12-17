@@ -1,7 +1,7 @@
 {
-    "versao":  "3.14.13",
-    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.13.zip",
-    "sha256":  "C474A27D6E3B3E24D3CD84FF5179204936601F971F58F74651A2548B7A5DD11A",
-    "notas":  "💬 novo: comentários dos clientes no Telegram — ligue em Configurações \u003e Telegram \u003e Comentários dos clientes",
-    "data":  "17/12/2026 02:40"
+    "versao":  "3.14.14",
+    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.14.zip",
+    "sha256":  "45E5090C50CC44ABE6CC4F2ECD2DF501E6E614ABA9D9149525AA60C3D0AB0394",
+    "notas":  "🛠️ se o arquivo da ponte sumir da pasta, ela se refaz sozinha; o instalador agora testa a ponte de verdade",
+    "data":  "17/12/2026 11:11"
 }
