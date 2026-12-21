@@ -6,6 +6,9 @@ $ErrorActionPreference = "Stop"
 $aqui = $PSScriptRoot
 $ext  = Join-Path (Split-Path -Parent $aqui) "shopee-live-v3.13.0"
 $versao = ([IO.File]::ReadAllText((Join-Path $ext "manifest.json"), [Text.Encoding]::UTF8) | ConvertFrom-Json).version
+# o background.js tem a versão escrita nele: se ficar diferente do manifest a extensão acha que está desatualizada
+$cod = [regex]::Match([IO.File]::ReadAllText((Join-Path $ext "background.js"), [Text.Encoding]::UTF8), 'VERSAO_CODIGO = "([^"]+)"').Groups[1].Value
+if ($cod -ne $versao) { throw "VERSAO_CODIGO do background.js ($cod) está diferente do manifest.json ($versao)." }
 $infoArq = Join-Path $aqui "versao.json"
 if (Test-Path $infoArq) {
   $ant = (Get-Content $infoArq -Raw | ConvertFrom-Json).versao

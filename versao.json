@@ -1,7 +1,7 @@
 {
-    "versao":  "3.14.14",
-    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.14.zip",
-    "sha256":  "45E5090C50CC44ABE6CC4F2ECD2DF501E6E614ABA9D9149525AA60C3D0AB0394",
-    "notas":  "🛠️ se o arquivo da ponte sumir da pasta, ela se refaz sozinha; o instalador agora testa a ponte de verdade",
-    "data":  "17/12/2026 11:11"
+    "versao":  "3.14.18",
+    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.18.zip",
+    "sha256":  "FDCB0D60EC90E44336F3D8952CCA5E3D56F3C31293C3245E335C3FF19E16C8CB",
+    "notas":  "comentários dos clientes e avisos da Shopee agora chegam no Telegram; não abre mais OBS a mais; acha todos os conjuntos de produtos; corrige Chrome preso em versão antiga",
+    "data":  "21/12/2026 08:22"
 }
