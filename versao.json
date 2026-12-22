@@ -1,7 +1,7 @@
 {
-    "versao":  "3.15.8",
-    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.15.8.zip",
-    "sha256":  "FE0EA5210A32E35477DDA85A7A523E5E77301054969B87906B6FAC0D84AEF56A",
-    "notas":  "a live abre bem mais rápido: cada passo segue assim que a tela aparece",
-    "data":  "22/12/2026 07:17"
+    "versao":  "3.15.9",
+    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.15.9.zip",
+    "sha256":  "A1E73A4EE7562E63D36F80188A378EDAF3F3213BF552A8E93643401CDE343F73",
+    "notas":  "mudar produtos da sacola durante a live não gera mais aviso falso",
+    "data":  "22/12/2026 14:30"
 }
