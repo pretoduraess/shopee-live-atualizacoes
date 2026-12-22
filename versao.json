@@ -1,7 +1,7 @@
 {
-    "versao":  "3.14.19",
-    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.14.19.zip",
-    "sha256":  "185894DA4B117AA98683C202C610B42A89ACD19875A9E07803CF54CC7011A703",
-    "notas":  "todo aviso da Shopee agora vai para o Telegram, dizendo se a live continua ao vivo ou se foi encerrada",
-    "data":  "21/12/2026 08:26"
+    "versao":  "3.15.1",
+    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.15.1.zip",
+    "sha256":  "C08256490434DDEB460578C470A1D7443ECCC1D6105896B4F2D221A41D711612",
+    "notas":  "nova aba Agendar: a live abre sozinha nos dias e horários que você escolher",
+    "data":  "22/12/2026 05:56"
 }
