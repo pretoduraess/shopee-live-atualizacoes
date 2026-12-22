@@ -1,7 +1,7 @@
 {
-    "versao":  "3.15.9",
-    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.15.9.zip",
-    "sha256":  "A1E73A4EE7562E63D36F80188A378EDAF3F3213BF552A8E93643401CDE343F73",
-    "notas":  "mudar produtos da sacola durante a live não gera mais aviso falso",
-    "data":  "22/12/2026 14:30"
+    "versao":  "3.15.10",
+    "zip":  "https://raw.githubusercontent.com/pretoduraess/shopee-live-atualizacoes/main/shopee-live-3.15.10.zip",
+    "sha256":  "850A9F17798E2C67C5C65939CEB8D44614D11675018BE4A4B0B3A9563ABDE153",
+    "notas":  "lembrete de que o cupom de 30s acabou não gera mais aviso falso",
+    "data":  "22/12/2026 20:30"
 }
